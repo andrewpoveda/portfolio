@@ -16,3 +16,4 @@ Open this folder in VS Code. Use Node 22 or newer and run npm ci once.
 Run npm run dev with Python 3 installed and open http://localhost:4173. Run npm run build after edits and refresh. Files starting with _ are skipped on the site but remain public on GitHub.
 
 Edit profile.json for the introduction and ordered project links. Vercel uses vercel.json to serve dist.
+In Markdown, type thought and press Control+Space to insert the post template.

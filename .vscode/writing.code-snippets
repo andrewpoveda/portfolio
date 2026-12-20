@@ -1,0 +1,8 @@
+{
+  "New writing entry": {
+    "scope": "markdown",
+    "prefix": "thought",
+    "body": ["# ${1:title}", "", "$0"],
+    "description": "Start a portfolio post"
+  }
+}
