@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env*
+.vercel/
+*.key
+*.pem
+.DS_Store
+drafts/
